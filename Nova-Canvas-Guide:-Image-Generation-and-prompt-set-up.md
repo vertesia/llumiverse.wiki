@@ -79,7 +79,7 @@ Inpainting allows you to selectively replace or modify parts of an image while k
   2. Mask image (white areas indicate regions to be modified, black areas remain unchanged)
 - `negative` (optional): Elements to avoid in the generated inpainted area
 
-## 7. OUTPAINTING
+### 7. OUTPAINTING
 
 Outpainting extends an existing image beyond its original boundaries, allowing you to expand the canvas in any direction while maintaining visual consistency with the original image.
 
