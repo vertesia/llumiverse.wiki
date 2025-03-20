@@ -69,6 +69,24 @@ Remove backgrounds from images, creating transparent PNGs.
 - `user`: Image attachment
 - No text prompt required for this mode
 
-Coming soon: 
 ### 6. INPAINTING
-### 7. OUTPAINTING
+
+Inpainting allows you to selectively replace or modify parts of an image while keeping the rest intact. This is useful for removing unwanted elements, adding new objects, or changing specific areas of an image.
+
+**Prompt Structure:**
+- `user`: Description of what to add to the masked area + two image attachments:
+  1. Source image (the original image to be modified)
+  2. Mask image (white areas indicate regions to be modified, black areas remain unchanged)
+- `negative` (optional): Elements to avoid in the generated inpainted area
+
+## 7. OUTPAINTING
+
+Outpainting extends an existing image beyond its original boundaries, allowing you to expand the canvas in any direction while maintaining visual consistency with the original image.
+
+**Prompt Structure:**
+- `user`: Description of what to generate in the extended area + two image attachments:
+  1. Source image (the original image to be expanded)
+  2. Mask image (white areas indicate regions to be generated, black areas remain unchanged)
+- `negative` (optional): Elements to avoid in the generated outpainted area
+
+**Note:** Both inpainting and outpainting require two images - the source image and a mask image. The mask image should have black areas indicating where to apply changes and white areas indicating what to preserve.
